@@ -1,8 +1,8 @@
 {
     "dev": {
         "ios": {
-            "min_version": "3.4.9",
-            "current_version": "3.4.9"
+            "min_version": "3.4.11",
+            "current_version": "3.4.11"
         },
         "android": {
             "min_version": "3.4.9",
@@ -11,8 +11,8 @@
     },
     "demo": {
         "ios": {
-            "min_version": "3.4.9",
-            "current_version": "3.4.7"
+            "min_version": "3.4.11",
+            "current_version": "3.4.11"
         },
         "android": {
             "min_version": "3.4.9",
