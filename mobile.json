@@ -22,7 +22,7 @@
     "prod": {
         "ios": {
             "min_version": "3.4.9",
-            "current_version": "3.4.6"
+            "current_version": "3.4.9"
         },
         "android": {
             "min_version": "3.4.9",
